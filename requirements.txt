@@ -1,0 +1,6 @@
+numpy>=1.24
+scikit-learn>=1.3
+joblib>=1.3
+requests>=2.31
+# Optional plotting dependency used by the report visualization helper.
+matplotlib>=3.7
