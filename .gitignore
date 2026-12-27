@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+models/*.joblib
+data/*.csv
+data/*.json
+results/*.json
+results/*.png
+results/*.md
+results/dashboard_*.log
+results/dashboard_job.json
+ui/node_modules/
+ui/dist/
+.DS_Store
